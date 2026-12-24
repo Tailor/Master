@@ -3,6 +3,14 @@
 All notable changes to the `master` CLI are documented here. This project adheres to
 [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+
+### Changed
+
+- Scaffolded backends pin **masterrecord ^1.61.0** and **mastercontroller ^2.19.0**. Nothing in the
+  scaffold had to change for them: a fresh app migrates, passes `master test`, and a generated
+  scaffold serves create, read, update and delete.
+
 ## [2.2.1]
 
 ### Fixed
